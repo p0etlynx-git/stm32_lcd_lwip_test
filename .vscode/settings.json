@@ -1,0 +1,21 @@
+{
+    // Отключаем IntelliSense от Microsoft C/C++ (чтобы не конфликтовал с clangd)
+    "C_Cpp.intelliSenseEngine": "disabled",
+    "C_Cpp.errorSquiggles": "disabled",
+    "C_Cpp.autocomplete": "disabled",
+    // Указываем clangd, где искать compile_commands.json (если он не в корне)
+    "clangd.arguments": [
+        "--compile-commands-dir=${workspaceFolder}/.pio/build/nucleo_f767zi",
+        "--background-index",
+        "--clang-tidy"
+    ],
+    // Явно указываем, что форматирование для C/C++ делает clangd
+    "[c]": {
+        "editor.defaultFormatter": "llvm-vs-code-extensions.vscode-clangd"
+    },
+    "[cpp]": {
+        "editor.defaultFormatter": "llvm-vs-code-extensions.vscode-clangd"
+    },
+    // Включаем форматирование при сохранении (опционально)
+    "editor.formatOnSave": false
+}
